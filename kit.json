@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "jak-ii-ps2-toolkit",
+  "name": "Jak II Co-op Kit",
+  "system": "PlayStation 2",
+  "edition": "USA v1.0",
+  "mode": "2-8 players explore together",
+  "requirements": "Jak II USA v1.0 ROM, PlayStation 2 emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/jak-ii-ps2-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
